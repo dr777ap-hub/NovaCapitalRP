@@ -1,0 +1,2 @@
+# NovaCapitalRP
+Script capitalrp
